@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python: ['3.14', '3.13', '3.12']
+        python: ['3.15', '3.14', '3.13', '3.12']
         node: ['26', '24', '22']
     steps:
       - uses: actions/checkout@v6
